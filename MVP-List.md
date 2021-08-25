@@ -1,28 +1,28 @@
 # 16bits, a 500px clone, is a social media application that allows users to share pictures that can be viewed, liked and commented by other users.
 
-- Hosting on Heroku 
+- Hosting on Heroku (1 hour)
 
-- New account creation, login, and guest/demo login
+- New account creation, login, and guest/demo login (2 days)
     - Users can sign up, sign in, sign out
     - Users can use a demo login to test the site
     - Users can't use certain features without logging in, such as uploading 
 
-- Uploads & Likes
+- Uploads & Likes (3 days)
     - users can upload, like, and comment on pictures
 
-- Follows
+- Follows (2 days)
     - users can follow other users
 
-- Home Feed
+- Home Feed (2 days)
     - users can see their feed containing either the users follows or recommended pictures
 
-- Profile Page
+- Profile Page ( 1 day)
     - registered users can have a profile page 
  
-- Production README
+- Production README (.5 day)
 
 
-## Bonus
+## Bonus (3 days)
 - Dark Mode
     - toggle between dark mode and light mode
 
