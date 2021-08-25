@@ -3,17 +3,17 @@
 - Hosting on Heroku 
 
 - New account creation, login, and guest/demo login
- - Users can sign up, sign in, sign out
- - Users can use a demo login to test the site
- - Users can't use certain features without logging in, such as uploading 
+    - Users can sign up, sign in, sign out
+    - Users can use a demo login to test the site
+    - Users can't use certain features without logging in, such as uploading 
 
 - Uploads & Likes
- - users can upload, like, and comment on pictures
+    - users can upload, like, and comment on pictures
 
 - Dark Mode
- - toggle between dark mode and light mode
+    - toggle between dark mode and light mode
 
 - Magic Links
- - User gives an email address and then clicks the magic link that is sent to their email—and they’re logged in
+     - User gives an email address and then clicks the magic link that is sent to their email—and they’re logged in
 
 - Production README
