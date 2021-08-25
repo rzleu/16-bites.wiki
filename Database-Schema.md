@@ -32,5 +32,8 @@
 | `user_id`    | integer   | not null, indexed, foreign key |
 | `photo_id`   | integer    | not null, indexed, foreign key |
 | `comment`    | text | not null, indexed |
+| `comment_id` | integer | index, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+- comment can be a reply to another comment
