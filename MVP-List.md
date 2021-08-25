@@ -16,4 +16,7 @@
 - Magic Links
      - User gives an email address and then clicks the magic link that is sent to their email—and they’re logged in
 
+- Search Users & Photos
+    - Users can search for other users and photos through text & tags
+
 - Production README
