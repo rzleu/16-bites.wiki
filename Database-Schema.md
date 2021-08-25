@@ -37,3 +37,15 @@
 | `updated_at` | datetime | not null |
 
 - comment can be a reply to another comment
+
+
+## `Follows`
+
+| column name | data type | details |
+| ----------- | --------- | --------|
+| `id`          | id        | not null, primary key|
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+- index on [:id, :user_id], unique: true
