@@ -2,10 +2,10 @@
 
 - Hosting on Heroku (1 hour)
 
-- New account creation, login, and guest/demo login (2 days)
+- Create accounts, logins, and guest/demo logins (2 days)
     - Users can sign up, sign in, sign out
     - Users can use a demo login to test the site
-    - Users can't use certain features without logging in, such as uploading 
+    - Some actions are prohibited, such as uploading, to non-users 
 
 - Uploads & Likes (3 days)
     - users can upload, like, and comment on pictures
