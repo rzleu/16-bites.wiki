@@ -10,6 +10,19 @@
 - Uploads & Likes
     - users can upload, like, and comment on pictures
 
+- Follows
+    - users can follow other users
+
+- Home Feed
+    - users can see their feed containing either the users follows or recommended pictures
+
+- Profile Page
+    - registered users can have a profile page 
+ 
+- Production README
+
+
+## Bonus
 - Dark Mode
     - toggle between dark mode and light mode
 
@@ -19,4 +32,3 @@
 - Search Users & Photos
     - Users can search for other users and photos through text & tags
 
-- Production README
