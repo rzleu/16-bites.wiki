@@ -1,4 +1,4 @@
-# 16bits, a 500px clone, is a social media application that allows users to share pictures that can be viewed, liked and commented by other users.
+# 16bits, a 500px clone, is a social media application that allows users to share pictures that can be viewed, liked and commented by other users and dedicated to food!
 
 - Hosting on Heroku (1 hour)
 
