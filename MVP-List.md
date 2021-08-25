@@ -27,7 +27,8 @@
     - toggle between dark mode and light mode
 
 - Magic Links
-     - User gives an email address and then clicks the magic link that is sent to their email—and they’re logged in
+    - User gives an email address and then clicks the magic link that is sent to their email—and they’re logged in
+    - Single Sign-on (SSO)
 
 - Search Users & Photos
     - Users can search for other users and photos through text & tags
