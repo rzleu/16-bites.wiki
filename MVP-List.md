@@ -1,4 +1,4 @@
-# 16bits, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+# 16bits, a 500px clone, is a social media application that allows users to share pictures that can be viewed, liked and commented by other users.
 
 - Hosting on Heroku 
 
