@@ -31,6 +31,6 @@
 - `POST /api/photos`
 - `DELETE /api/photos/:id`
 
-#### Bonus
+### Bonus
 
 - I want to somehow generate dynamic photos based on a user's location so I'll probably want an api endpoint that accepts a user's location then performs a get request to the backend to fetch photos.
