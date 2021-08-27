@@ -15,6 +15,7 @@
 
 - `GET /api/users`
 - `POST /api/users`
+- `PATCH /api/users` - current user can update profile
 
 ### Likes (Like and Unlike a photo)
 
@@ -30,6 +31,7 @@
 
 - `POST /api/photos`
 - `DELETE /api/photos/:id`
+- `GET /api/photos/:id/likes` - gets all likes for a photo
 
 ### Bonus
 
