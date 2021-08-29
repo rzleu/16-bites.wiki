@@ -19,24 +19,12 @@
                 title: "One Year Anniversary",
                 description: "A beautiful day indoors coding with coffee and sushi",
                 userId: [uuid],
-                comments: [{
-                  id: [uuid],
-                  parent_id: [uuid],
-                  user_id: [uuid],
-                  content: 'This is awesome!'
-                },]
             },
             [uuid]: {
                 id: [uuid],
                 title: "Chugger of Milk",
                 description: "One chip aftermath. RIP",
                 userId: [uuid],
-                comments: [{
-                  id: [uuid],
-                  parent_id: [uuid],
-                  user_id: [uuid],
-                  content: 'This is awesome!'
-                }]
             }
         },
         follows: {
@@ -50,6 +38,22 @@
                 followedId: [uuid],
                 followerId: [uuid]
             }
+        },
+       comments: {
+              [uuid]:{
+                  id: [uuid],
+                  photo_id: [uuid],
+                  parent_id: [uuid],
+                  user_id: [uuid],
+                  content: 'This is awesome!'
+                },
+              [uuid]: {
+                id: [uuid],
+                photo_id: [uuid],
+                parent_id: [uuid],
+                user_id: [uuid],
+                content: 'This is ok!'
+              }
         }
     },
     session: {
