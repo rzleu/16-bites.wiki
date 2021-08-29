@@ -39,7 +39,7 @@
                 followerId: [uuid]
             }
         },
-       comments: {
+        comments: {
               [uuid]:{
                   id: [uuid],
                   photo_id: [uuid],
