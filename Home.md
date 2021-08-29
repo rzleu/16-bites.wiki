@@ -5,3 +5,4 @@ Welcome to the 16-bites wiki! 16 bites is a social media application that allows
 - [Database Schema](https://github.com/rzleu/16-bites/wiki/Database-Schema)
 - [Sample State](https://github.com/rzleu/16-bites/wiki/Sample-State)
 - [Backend Routes](https://github.com/rzleu/16-bites/wiki/Backend-Routes)
+- [Frontend Routes](https://github.com/rzleu/16-bites/wiki/Frontend-Routes)
