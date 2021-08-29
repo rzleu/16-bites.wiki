@@ -7,15 +7,15 @@
 ## `/:id`
 - Custom default feed based on location
 
-## /users/:userId
+## `/users/:userId`
 - ProfileComponent
      
-## /manage/upload
+## `/manage/upload`
 - PhotoUploadComponent
 
-## /photos/:id
+## `/photos/:id`
 - PhotoDisplayComponent
 
-## /photos/:id/manage
+## `/photos/:id/manage`
 - PhotoManageComponent
 
