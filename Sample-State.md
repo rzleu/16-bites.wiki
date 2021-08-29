@@ -17,7 +17,7 @@
             [uuid]: {
                 id: [uuid],
                 title: "One Year Anniversary",
-                description: "A beautiful Day indoors coding with coffee and sushi",
+                description: "A beautiful day indoors coding with coffee and sushi",
                 userId: [uuid],
                 comments: [{
                   id: [uuid],
