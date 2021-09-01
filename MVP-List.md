@@ -12,6 +12,7 @@
 ## 3. Uploads (3 days)
 - users can upload, like, and comment on pictures
 - users can delete an upload
+- CRUD: create, read, update, destroy photos 
 
 ## 4. Follows (2 days)
 - users can follow other users
