@@ -6,29 +6,35 @@ Times are an estimate
 - CI/CD on Heroku
 - Full-site on Heroku
 
-## 2. Create accounts, logins, and guest/demo logins (2 days)
-- Users can sign up, sign in, sign out (.5 days)
-- Users can use a demo login to test the site (2 hours)
-- Some actions are prohibited, such as uploading, to non-users (2 hours) 
+## 5. Splash Page & Authentication (2 days)
+- users can be redirected to a log in/sign up page from the home page
+- users will be given error messages when invalid credentials are submitted
+- users can use a demo login account to explore the site
+- users can sign in, sign up, and log out
 
-## 3. Uploads (3 days)
-- users can upload, like, and comment on pictures (1 day)
-- users can delete an upload (.5 days)
-- CRUD: create, read, update, destroy photos 
+## 3. Uploads (2 days)
+- logged in users can perform CRUD operations for photos
+- users can upload pictures
+- users can delete pictures
+- users can update pictures
+- users can destroy pictures
 
 ## 4. Follows (2 days)
-- users can follow other users
-- users can unfollow other users
-- user can see all the users they are following 
+- everyone can see a users follows
+- signed in users can un-follow other users 
 
-## 5. Home Feed (2 days)
-- users can see their feed containing either the followed users
-- part of users feed contains randomly generated photos based on location
+## 5. Home feed (2 days)
+- signed in users can view a custom home page based on their follows
+- signed in users can see posts from people they follow
+- all users can view custom home page based on location
+- AWS
+
 
 ## 6. Profile Page ( 1 day)
 - registered users can have a profile page
 - profile page shows a user's posts
 - profile page shows a user's follows
+- logged in users can update their own profile pages
  
 ## 7. Production README (.5 day)
 
@@ -42,4 +48,7 @@ Times are an estimate
 
 - Search Users & Photos
     - Users can search for other users and photos through text & tags
+
+- Comments & Likes
+    - Users can comment and like on photos
 
