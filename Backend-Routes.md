@@ -1,10 +1,10 @@
 # Backend Routes
 
-## API endpoints
-
-### HTML
+## HTML
 
 - `GET / StaticPagesController#root`
+
+## API endpoints
 
 ### Session (Sign-in & Sign-out)
 
@@ -31,6 +31,7 @@
 ### Photos (upload and delete photos)
 
 - `POST /api/photos` create photo
+- `POST /api/photos/:id` edit photo 
 - `DELETE /api/photos/:id` delete photo
 - `GET /api/photos/:id/likes` - get all likes for a photo 
 
