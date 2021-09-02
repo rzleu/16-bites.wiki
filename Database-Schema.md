@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## `Users`
+## `users`
 
 | column name | data type | details |
 | ----------- | --------- | --------|
@@ -12,7 +12,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-## `Likes`
+## `likes`
 
 | column name | data type | details |
 | ----------- | --------- | --------|
@@ -24,7 +24,7 @@
 
 - index on [:photo_id, :user_id], unique: true
 
-## `Comments`
+## `comments`
 
 | column name | data type | details |
 | ----------- | --------- | --------|
@@ -39,7 +39,7 @@
 - comment can be a reply to another comment
 
 
-## `Follows`
+## `follows`
 
 | column name | data type | details |
 | ----------- | --------- | --------|
