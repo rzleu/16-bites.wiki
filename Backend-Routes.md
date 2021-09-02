@@ -8,30 +8,31 @@
 
 ### Session (Sign-in & Sign-out)
 
-- `POST /api/session`
-- `DELETE /api/session`
+- `POST /api/session`  log in, return current user params
+- `DELETE /api/session` log out, destroy from local storage
 
 ### Users (Sign-up & Search Users)
 
-- `GET /api/users`
-- `POST /api/users`
-- `PATCH /api/users` - current user can update profile
+- `GET /api/users/:id` return a user, follows and photos
+- `POST /api/users`  create new user, redirect to user page, return user params
+- `PATCH /api/users` - current user can update profile\
+- `DELETE /api/users/:id` delete logged in user, redirect to root
 
 ### Likes (Like and Unlike a photo)
 
-- `POST /api/likes`
-- `DELETE /api/likes/:id`
+- `POST /api/photo/:id/like` create like
+- `DELETE /api/photo/:id/like` delete like
 
 ### Follow (Follow and Unfollow a user)
 
-- `POST /api/follows`
-- `DELETE /api/follows/:id`
+- `POST /api/follows` create a follow
+- `DELETE /api/follows/:id` delete a follow
 
 ### Photos (upload and delete photos)
 
-- `POST /api/photos`
-- `DELETE /api/photos/:id`
-- `GET /api/photos/:id/likes` - gets all likes for a photo
+- `POST /api/photos` create photo
+- `DELETE /api/photos/:id` delete photo
+- `GET /api/photos/:id/likes` - get all likes for a photo 
 
 ### Bonus
 
