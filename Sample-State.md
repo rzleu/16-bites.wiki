@@ -4,62 +4,68 @@
 {
     entities: {
         users: {
-            [uuid]: {
-                id: [uuid],
+            0: {
+                id: 0,
                 username: "Anthill499"
             },
-            [uuid]: {
-                id: [uuid],
+            1: {
+                id: 1,
                 username: "Chairman_Mechenko"
             }
         },
         photos: {
-            [uuid]: {
-                id: [uuid],
+            10: {
+                id: 10,
                 title: "One Year Anniversary",
                 description: "A beautiful day indoors coding with coffee and sushi",
-                userId: [uuid],
+                userId: 0,
+                URL: using AWS so maybe some reference to that here
             },
-            [uuid]: {
-                id: [uuid],
+            11: {
+                id: 11,
                 title: "Chugger of Milk",
                 description: "One chip aftermath. RIP",
-                userId: [uuid],
+                userId: 1,
+                URL: using AWS so maybe some reference to that here
             }
         },
         follows: {
-            [uuid]: {
-                id: [uuid],
-                followedId: [uuid],
-                followerId: [uuid]
+            30: {
+                id: 31,
+                user: 0,
+                followerId: 1
             },
-            [uuid]: {
-                id: [uuid],
-                followedId: [uuid],
-                followerId: [uuid]
+            31: {
+                id: 31,
+                user: 1,
+                followerId: 0
             }
         },
         comments: {
-              [uuid]:{
-                  id: [uuid],
-                  photo_id: [uuid],
-                  parent_id: [uuid],
-                  user_id: [uuid],
+              40:{
+                  id: 41,
+                  photoId: 10,
+                  parentId: null,
+                  userId: 1,
                   content: 'This is awesome!'
                 },
-              [uuid]: {
-                id: [uuid],
-                photo_id: [uuid],
-                parent_id: [uuid],
-                user_id: [uuid],
+              41: {
+                id: 41,
+                photoId: 10,
+                parentId: 40,
+                userId: 0,
                 content: 'This is ok!'
               }
         }
     },
     session: {
-        id: [uuid],
+        id: 50,
     },
-    ui: {
+    errors: {
+        signIn: ["Invalid credentials],
+        signUp: ["Username must be unique", "Invalid password", "Invalid username"]
+    }
+    UI: {
         dark_mode: true/false (local storage?)
     },
 }
