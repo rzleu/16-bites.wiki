@@ -1,24 +1,49 @@
+## `/`
+```jsx 
+<NavBar />
+  - <Tabs />
+  - <SignOut /> (if signed-in)
+```
+
 ## `/login`
-- create session
+```jsx
+<Login />
+```
 
 ## `/signup`
-- create user, session and sign-in
+```jsx
+<SignUp />
+```
 
 ## `/:id`
-- Custom default feed based on location
+```jsx
+<UserProfile />
+  - <Feed />
+  - <Follow />
+````
 
 ## `/users/:userId`
-- ProfileComponent
-- FollowComponent
+```jsx
+<Profile />
+  - <Feed />
+  - <Follow />
+````
      
 ## `/manage/upload`
-- PhotoUploadComponent
+```jsx
+ <PhotoUpload />
+  - <DetailForm />
+```
 
 ## `/photos/:id`
-- PhotoDisplayComponent
-- LikeComponent
-- CommentComponent
+```jsx
+<PhotoDisplay />
+  - <Like />
+  - <Comment />
+```
 
 ## `/photos/:id/manage`
-- PhotoManageComponent
+```jsx
+<PhotoManage />
+```
 
