@@ -66,7 +66,7 @@
         signUp: ["Username must be unique", "Invalid password", "Invalid username"]
     }
     UI: {
-        dark_mode: true/false (local storage?)
+        darkMode: true/false (local storage?)
     },
 }
 ```
